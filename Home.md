@@ -1,4 +1,4 @@
-HTSTakvim Yardım Dokümantasyonu
+
 HTSTakvim, C#, HTML, CSS ve JavaScript dillerini kullanarak geliştirilmiş bir MVC tabanlı takvim uygulamasıdır. Bu dokümantasyon, HTSTakvim'in kurulumu, kullanımı ve temel özellikleri hakkında bilgi sağlamaktadır.
 
 Kurulum
