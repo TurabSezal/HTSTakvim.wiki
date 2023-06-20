@@ -2,6 +2,7 @@
 HTSTakvim, C#, HTML, CSS ve JavaScript dillerini kullanarak geliştirilmiş bir MVC tabanlı takvim uygulamasıdır. Bu dokümantasyon, HTSTakvim'in kurulumu, kullanımı ve temel özellikleri hakkında bilgi sağlamaktadır.
 
 Kurulum
+
 Projeyi GitHub reposundan indirin veya kopyalayın.
 
 Visual Studio'u açın ve projeyi açmak için "File" menüsünden "Open" seçeneğini seçin veya "File" menüsünden "Open Project/Solution" seçeneğini seçin.
