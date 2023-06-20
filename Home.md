@@ -11,9 +11,14 @@ Projeyi bulun ve seçin. Projenizin dosya uzantısı .sln (solution) olacaktır.
 
 Projeyi açtıktan sonra, çözüm keşfi ve dosyaların yüklenmesi biraz sürebilir. Visual Studio otomatik olarak bağımlılıkları yükleyecektir.
 
+Projeye kendi veri tabanınızı eklemeniz gerekmektedir.
+
+Projenin Model adlı klasörün içersinden yer alan "Model1.edmx" adlı dosyanın içerisinde "Model1.Context.tt" adlı dosyanın içerisinde yer alan "Model1.Context.cs" sınıfında kullandığım veri tabanının kod seviyesini görebilirsiniz.
+
 Projeyi derlemek ve çalıştırmak için "Debug" menüsünden "Start Debugging" seçeneğini seçebilir veya "F5" tuşuna basabilirsiniz.
 
 Kullanım
+
 HTSTakvim uygulaması başlatıldığında, bir takvim görüntülenecektir.
 
 Takvimdeki etkinlikleri görüntülemek için tarihleri seçin veya takvimdeki etkinliklere tıklayın.
